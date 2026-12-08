@@ -1,0 +1,628 @@
+[    0.000000] Linux version 6.12.27-minimal (TheSugarAlien@Laptok) (x86_64-buildroot-linux-gnu-gcc.br_real (Buildroot -g0a381ecf) 13.4.0, GNU ld (GNU Binutils) 2.43.1) #1 SMP Sun Dec  6 23:50:52 CET 2026
+[    0.000000] Command line: root=/dev/vda rw rootwait console=ttyS0 printk.time=1 panic=-1 quiet initcall_debug log_buf_len=4M
+[    0.000000] BIOS-provided physical RAM map:
+[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000000f0000-0x00000000000fffff] reserved
+[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x000000000ffdcfff] usable
+[    0.000000] BIOS-e820: [mem 0x000000000ffdd000-0x000000000fffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000feffc000-0x00000000feffffff] reserved
+[    0.000000] BIOS-e820: [mem 0x00000000fffc0000-0x00000000ffffffff] reserved
+[    0.000000] NX (Execute Disable) protection: active
+[    0.000000] APIC: Static calls initialized
+[    0.000000] Hypervisor detected: KVM
+[    0.000000] kvm-clock: Using msrs 4b564d01 and 4b564d00
+[    0.000000] kvm-clock: using sched offset of 40029345 cycles
+[    0.000001] clocksource: kvm-clock: mask: 0xffffffffffffffff max_cycles: 0x1cd42e4dffb, max_idle_ns: 881590591483 ns
+[    0.000002] tsc: Detected 2688.000 MHz processor
+[    0.000125] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[    0.000126] e820: remove [mem 0x000a0000-0x000fffff] usable
+[    0.000128] last_pfn = 0xffdd max_arch_pfn = 0x400000000
+[    0.000129] x86/PAT: PAT support disabled because CONFIG_X86_PAT is disabled in the kernel.
+[    0.000134] x86/PAT: Configuration [0-7]: WB  WT  UC- UC  WB  WT  UC- UC  
+[    0.002167] found SMP MP-table at [mem 0x000f54c0-0x000f54cf]
+[    0.002170] Using GB pages for direct mapping
+[    0.004589] printk: log_buf_len: 4194304 bytes
+[    0.004591] printk: early log buf free: 129360(98%)
+[    0.004605] Intel MultiProcessor Specification v1.4
+[    0.004606] MPTABLE: OEM ID: BOCHSCPU
+[    0.004606] MPTABLE: Product ID: 0.1         
+[    0.004607] MPTABLE: APIC at: 0xFEE00000
+[    0.004614] Zone ranges:
+[    0.004615]   DMA32    [mem 0x0000000000001000-0x000000000ffdcfff]
+[    0.004616]   Normal   empty
+[    0.004617] Movable zone start for each node
+[    0.004617] Early memory node ranges
+[    0.004618]   node   0: [mem 0x0000000000001000-0x000000000009efff]
+[    0.004619]   node   0: [mem 0x0000000000100000-0x000000000ffdcfff]
+[    0.004619] Initmem setup node 0 [mem 0x0000000000001000-0x000000000ffdcfff]
+[    0.004756] On node 0, zone DMA32: 1 pages in unavailable ranges
+[    0.005035] On node 0, zone DMA32: 97 pages in unavailable ranges
+[    0.005036] On node 0, zone DMA32: 35 pages in unavailable ranges
+[    0.005248] Intel MultiProcessor Specification v1.4
+[    0.005249] MPTABLE: OEM ID: BOCHSCPU
+[    0.005249] MPTABLE: Product ID: 0.1         
+[    0.005249] MPTABLE: APIC at: 0xFEE00000
+[    0.005251] Processor #0 (Bootup-CPU)
+[    0.005252] Processor #1
+[    0.005274] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+[    0.005275] Processors: 2
+[    0.005276] TSC deadline timer available
+[    0.005278] CPU topo: Max. logical packages:   2
+[    0.005278] CPU topo: Max. logical dies:       2
+[    0.005278] CPU topo: Max. dies per package:   1
+[    0.005280] CPU topo: Max. threads per core:   1
+[    0.005280] CPU topo: Num. cores per package:     1
+[    0.005281] CPU topo: Num. threads per package:   1
+[    0.005281] CPU topo: Allowing 2 present CPUs plus 0 hotplug CPUs
+[    0.005289] kvm-guest: APIC: eoi() replaced with 0xffffffff81032920()
+[    0.005292] kvm-guest: KVM setup pv remote TLB flush
+[    0.005295] kvm-guest: setup PV sched yield
+[    0.005297] [mem 0x10000000-0xfeffbfff] available for PCI devices
+[    0.005298] Booting paravirtualized kernel on KVM
+[    0.005298] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645519600211568 ns
+[    0.005300] setup_percpu: NR_CPUS:64 nr_cpumask_bits:2 nr_cpu_ids:2 nr_node_ids:1
+[    0.005504] percpu: Embedded 40 pages/cpu s133272 r0 d30568 u1048576
+[    0.005506] pcpu-alloc: s133272 r0 d30568 u1048576 alloc=1*2097152
+[    0.005508] pcpu-alloc: [0] 0 1 
+[    0.005522] Kernel command line: root=/dev/vda rw rootwait console=ttyS0 printk.time=1 panic=-1 quiet initcall_debug log_buf_len=4M
+[    0.005542] random: crng init done
+[    0.005557] Dentry cache hash table entries: 32768 (order: 6, 262144 bytes, linear)
+[    0.005565] Inode-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)
+[    0.005583] Built 1 zonelists, mobility grouping on.  Total pages: 65403
+[    0.005584] mem auto-init: stack:all(zero), heap alloc:off, heap free:off
+[    0.005798] SLUB: HWalign=64, Order=0-1, MinObjects=0, CPUs=2, Nodes=1
+[    0.005820] rcu: Hierarchical RCU implementation.
+[    0.005820] rcu: 	RCU restricting CPUs from NR_CPUS=64 to nr_cpu_ids=2.
+[    0.005821] rcu: RCU calculated value of scheduler-enlistment delay is 25 jiffies.
+[    0.005821] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=2
+[    0.005829] NR_IRQS: 4352, nr_irqs: 440, preallocated irqs: 16
+[    0.005979] rcu: srcu_init: Setting srcu_struct sizes based on contention.
+[    0.006023] printk: legacy console [ttyS0] enabled
+[    0.006035] APIC: Switch to symmetric I/O mode setup
+[    0.006038] kvm-guest: APIC: send_IPI_mask() replaced with 0xffffffff81032e90()
+[    0.006039] kvm-guest: APIC: send_IPI_mask_allbutself() replaced with 0xffffffff81032e60()
+[    0.006039] kvm-guest: setup PV IPIs
+[    0.006557] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x26bef67878b, max_idle_ns: 440795293631 ns
+[    0.006559] Calibrating delay loop (skipped) preset value.. 5376.00 BogoMIPS (lpj=10752000)
+[    0.006644] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[    0.006645] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0
+[    0.006649] Spectre V2 : User space: Vulnerable
+[    0.006650] Speculative Store Bypass: Vulnerable
+[    0.006660] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'
+[    0.006661] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'
+[    0.006661] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'
+[    0.006662] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256
+[    0.006663] x86/fpu: Enabled xstate features 0x7, context size is 832 bytes, using 'compacted' format.
+[    0.006852] Freeing SMP alternatives memory: 20K
+[    0.006853] pid_max: default: 32768 minimum: 301
+[    0.006859] Mount-cache hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    0.006860] Mountpoint-cache hash table entries: 512 (order: 0, 4096 bytes, linear)
+[    0.006917] smpboot: CPU0: 12th Gen Intel(R) Core(TM) i7-12650H (family: 0x6, model: 0x9a, stepping: 0x3)
+[    0.026572] calling  0xffffffff818cfa50 @ 1
+[    0.026576] Performance Events: unsupported p6 CPU model 154 no PMU driver, software events only.
+[    0.026578] initcall 0xffffffff818cfa50 returned 0 after 0 usecs
+[    0.026579] calling  0xffffffff818d5720 @ 1
+[    0.026603] initcall 0xffffffff818d5720 returned 0 after 0 usecs
+[    0.026604] calling  0xffffffff818d6050 @ 1
+[    0.026604] signal: max sigframe size: 1360
+[    0.026605] initcall 0xffffffff818d6050 returned 0 after 0 usecs
+[    0.026605] calling  0xffffffff818db2b0 @ 1
+[    0.026606] initcall 0xffffffff818db2b0 returned 0 after 0 usecs
+[    0.026606] calling  0xffffffff818dcdf0 @ 1
+[    0.026607] initcall 0xffffffff818dcdf0 returned 0 after 0 usecs
+[    0.026607] calling  0xffffffff818de260 @ 1
+[    0.026608] initcall 0xffffffff818de260 returned 0 after 0 usecs
+[    0.026609] calling  0xffffffff818de4c0 @ 1
+[    0.026611] initcall 0xffffffff818de4c0 returned 0 after 0 usecs
+[    0.026611] calling  0xffffffff818e2ca0 @ 1
+[    0.026612] initcall 0xffffffff818e2ca0 returned 0 after 0 usecs
+[    0.026612] calling  0xffffffff818e51e0 @ 1
+[    0.026613] initcall 0xffffffff818e51e0 returned 0 after 0 usecs
+[    0.026614] calling  0xffffffff818e8180 @ 1
+[    0.026631] initcall 0xffffffff818e8180 returned 0 after 0 usecs
+[    0.026631] calling  0xffffffff818e87c0 @ 1
+[    0.026633] initcall 0xffffffff818e87c0 returned 0 after 0 usecs
+[    0.026634] calling  0xffffffff818e8850 @ 1
+[    0.026635] initcall 0xffffffff818e8850 returned 0 after 0 usecs
+[    0.026636] calling  0xffffffff818ea050 @ 1
+[    0.026636] initcall 0xffffffff818ea050 returned 0 after 0 usecs
+[    0.026637] calling  0xffffffff818eb240 @ 1
+[    0.026638] initcall 0xffffffff818eb240 returned 0 after 0 usecs
+[    0.026638] calling  0xffffffff818eb810 @ 1
+[    0.026638] rcu: Hierarchical SRCU implementation.
+[    0.026639] rcu: 	Max phase no-delay instances is 1000.
+[    0.026639] initcall 0xffffffff818eb810 returned 0 after 0 usecs
+[    0.026640] calling  0xffffffff818eb9a0 @ 1
+[    0.026655] initcall 0xffffffff818eb9a0 returned 0 after 0 usecs
+[    0.026655] calling  0xffffffff818eb980 @ 1
+[    0.026656] initcall 0xffffffff818eb980 returned 0 after 0 usecs
+[    0.026656] calling  0xffffffff818eb970 @ 1
+[    0.026656] initcall 0xffffffff818eb970 returned 0 after 0 usecs
+[    0.026657] calling  0xffffffff818ed7f0 @ 1
+[    0.026663] initcall 0xffffffff818ed7f0 returned 0 after 0 usecs
+[    0.026664] calling  0xffffffff818ed8c0 @ 1
+[    0.026664] initcall 0xffffffff818ed8c0 returned 0 after 0 usecs
+[    0.026665] calling  0xffffffff818ed8d0 @ 1
+[    0.026665] initcall 0xffffffff818ed8d0 returned 0 after 0 usecs
+[    0.026665] calling  0xffffffff818f1d20 @ 1
+[    0.026666] initcall 0xffffffff818f1d20 returned 0 after 0 usecs
+[    0.026666] calling  0xffffffff818f61f0 @ 1
+[    0.026668] initcall 0xffffffff818f61f0 returned 0 after 0 usecs
+[    0.026668] calling  0xffffffff818f7080 @ 1
+[    0.026669] initcall 0xffffffff818f7080 returned 0 after 0 usecs
+[    0.026669] calling  0xffffffff818f72e0 @ 1
+[    0.026670] initcall 0xffffffff818f72e0 returned 0 after 0 usecs
+[    0.030575] smp: Bringing up secondary CPUs ...
+[    0.034627] smpboot: x86: Booting SMP configuration:
+[    0.034629] .... node  #0, CPUs:      #1
+[    0.038723] smp: Brought up 1 node, 2 CPUs
+[    0.038726] smpboot: Total of 2 processors activated (10752.00 BogoMIPS)
+[    0.042580] Memory: 226212K/261612K available (6144K kernel code, 687K rwdata, 556K rodata, 736K init, 600K bss, 34148K reserved, 0K cma-reserved)
+[    0.042827] devtmpfs: initialized
+[    0.042901] calling  0xffffffff818f84d0 @ 1
+[    0.042903] initcall 0xffffffff818f84d0 returned 0 after 0 usecs
+[    0.042904] calling  0xffffffff818f9de0 @ 1
+[    0.042905] initcall 0xffffffff818f9de0 returned 0 after 0 usecs
+[    0.042905] calling  0xffffffff818ffd20 @ 1
+[    0.043154] initcall 0xffffffff818ffd20 returned 0 after 0 usecs
+[    0.043159] calling  0xffffffff818df4d0 @ 1
+[    0.043160] initcall 0xffffffff818df4d0 returned 0 after 0 usecs
+[    0.043160] calling  0xffffffff818e88c0 @ 1
+[    0.043169] initcall 0xffffffff818e88c0 returned 0 after 0 usecs
+[    0.043170] calling  0xffffffff818e9bd0 @ 1
+[    0.043172] initcall 0xffffffff818e9bd0 returned 0 after 0 usecs
+[    0.043173] calling  0xffffffff818eb760 @ 1
+[    0.043174] initcall 0xffffffff818eb760 returned 0 after 0 usecs
+[    0.043175] calling  0xffffffff818ed290 @ 1
+[    0.043176] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 7645041785100000 ns
+[    0.043178] initcall 0xffffffff818ed290 returned 0 after 0 usecs
+[    0.043178] calling  0xffffffff818ed560 @ 1
+[    0.043179] futex hash table entries: 512 (order: 3, 32768 bytes, linear)
+[    0.043182] initcall 0xffffffff818ed560 returned 0 after 0 usecs
+[    0.043183] calling  0xffffffff818f70e0 @ 1
+[    0.043186] initcall 0xffffffff818f70e0 returned 0 after 0 usecs
+[    0.043187] calling  0xffffffff818f7240 @ 1
+[    0.043188] initcall 0xffffffff818f7240 returned 0 after 0 usecs
+[    0.043188] calling  0xffffffff818f7260 @ 1
+[    0.043189] initcall 0xffffffff818f7260 returned 0 after 0 usecs
+[    0.043189] calling  0xffffffff81230680 @ 1
+[    0.043197] initcall 0xffffffff81230680 returned 0 after 0 usecs
+[    0.043197] calling  0xffffffff818fc2b0 @ 1
+[    0.043203] initcall 0xffffffff818fc2b0 returned 0 after 0 usecs
+[    0.043204] calling  0xffffffff818fc390 @ 1
+[    0.043205] initcall 0xffffffff818fc390 returned 0 after 0 usecs
+[    0.043205] calling  0xffffffff818fc370 @ 1
+[    0.043206] initcall 0xffffffff818fc370 returned 0 after 0 usecs
+[    0.043206] calling  0xffffffff818fc900 @ 1
+[    0.043207] initcall 0xffffffff818fc900 returned 0 after 0 usecs
+[    0.043207] calling  0xffffffff818fd7c0 @ 1
+[    0.043227] NET: Registered PF_NETLINK/PF_ROUTE protocol family
+[    0.043232] initcall 0xffffffff818fd7c0 returned 0 after 0 usecs
+[    0.043233] calling  0xffffffff818fd9f0 @ 1
+[    0.043235] initcall 0xffffffff818fd9f0 returned 0 after 0 usecs
+[    0.043238] calling  0xffffffff818eb450 @ 1
+[    0.043264] initcall 0xffffffff818eb450 returned 0 after 0 usecs
+[    0.043265] calling  0xffffffff818ee310 @ 1
+[    0.043267] initcall 0xffffffff818ee310 returned 0 after 0 usecs
+[    0.043267] calling  0xffffffff818ee350 @ 1
+[    0.043268] initcall 0xffffffff818ee350 returned 0 after 0 usecs
+[    0.043269] calling  0xffffffff818f2880 @ 1
+[    0.043271] initcall 0xffffffff818f2880 returned 0 after 0 usecs
+[    0.043271] calling  0xffffffff818f9d40 @ 1
+[    0.043273] initcall 0xffffffff818f9d40 returned 0 after 0 usecs
+[    0.043273] calling  0xffffffff818fa2c0 @ 1
+[    0.043276] initcall 0xffffffff818fa2c0 returned 0 after 0 usecs
+[    0.043277] calling  0xffffffff818fa420 @ 1
+[    0.043278] initcall 0xffffffff818fa420 returned 0 after 0 usecs
+[    0.043278] calling  0xffffffff818fb600 @ 1
+[    0.043280] initcall 0xffffffff818fb600 returned 0 after 0 usecs
+[    0.043280] calling  0xffffffff818fbdc0 @ 1
+[    0.043281] initcall 0xffffffff818fbdc0 returned 0 after 0 usecs
+[    0.043282] calling  0xffffffff81902430 @ 1
+[    0.043282] initcall 0xffffffff81902430 returned 0 after 0 usecs
+[    0.043283] calling  0xffffffff819025a0 @ 1
+[    0.043284] initcall 0xffffffff819025a0 returned 0 after 0 usecs
+[    0.043286] calling  0xffffffff818d3e00 @ 1
+[    0.043287] initcall 0xffffffff818d3e00 returned -19 after 0 usecs
+[    0.043287] calling  0xffffffff818d4ff0 @ 1
+[    0.043288] initcall 0xffffffff818d4ff0 returned -19 after 0 usecs
+[    0.043288] calling  0xffffffff818d73b0 @ 1
+[    0.043290] initcall 0xffffffff818d73b0 returned 0 after 0 usecs
+[    0.043291] calling  0xffffffff818d7680 @ 1
+[    0.043291] initcall 0xffffffff818d7680 returned 0 after 0 usecs
+[    0.043292] calling  0xffffffff818d93b0 @ 1
+[    0.043292] initcall 0xffffffff818d93b0 returned 0 after 0 usecs
+[    0.043293] calling  0xffffffff818da9a0 @ 1
+[    0.043293] initcall 0xffffffff818da9a0 returned 0 after 0 usecs
+[    0.043294] calling  0xffffffff818df030 @ 1
+[    0.043295] initcall 0xffffffff818df030 returned 0 after 0 usecs
+[    0.043295] calling  0xffffffff818e4dc0 @ 1
+[    0.043300] initcall 0xffffffff818e4dc0 returned 0 after 0 usecs
+[    0.043301] calling  0xffffffff818e4c50 @ 1
+[    0.043302] initcall 0xffffffff818e4c50 returned 0 after 0 usecs
+[    0.043303] calling  0xffffffff8124ab50 @ 1
+[    0.043309] initcall 0xffffffff8124ab50 returned 0 after 0 usecs
+[    0.043309] calling  0xffffffff819007e0 @ 1
+[    0.043348] PCI: Using configuration type 1 for base access
+[    0.043349] initcall 0xffffffff819007e0 returned 0 after 0 usecs
+[    0.043352] calling  0xffffffff818cfa40 @ 1
+[    0.043358] initcall 0xffffffff818cfa40 returned 0 after 0 usecs
+[    0.043359] calling  0xffffffff818d0ca0 @ 1
+[    0.043359] initcall 0xffffffff818d0ca0 returned 0 after 0 usecs
+[    0.043360] calling  0xffffffff818e86e0 @ 1
+[    0.043361] initcall 0xffffffff818e86e0 returned 0 after 0 usecs
+[    0.043361] calling  0xffffffff818e9730 @ 1
+[    0.043362] initcall 0xffffffff818e9730 returned 0 after 0 usecs
+[    0.043363] calling  0xffffffff818e9f60 @ 1
+[    0.043367] initcall 0xffffffff818e9f60 returned 0 after 0 usecs
+[    0.043367] calling  0xffffffff818eddb0 @ 1
+[    0.043391] initcall 0xffffffff818eddb0 returned 0 after 0 usecs
+[    0.043392] calling  0xffffffff818ee0e0 @ 1
+[    0.043393] initcall 0xffffffff818ee0e0 returned 0 after 0 usecs
+[    0.043393] calling  0xffffffff818ee320 @ 1
+[    0.043414] initcall 0xffffffff818ee320 returned 0 after 0 usecs
+[    0.043415] calling  0xffffffff818f0020 @ 1
+[    0.043415] initcall 0xffffffff818f0020 returned 0 after 0 usecs
+[    0.043416] calling  0xffffffff810f8ad0 @ 1
+[    0.043416] initcall 0xffffffff810f8ad0 returned 0 after 0 usecs
+[    0.043417] calling  0xffffffff810f8b00 @ 1
+[    0.043417] initcall 0xffffffff810f8b00 returned 0 after 0 usecs
+[    0.043418] calling  0xffffffff818f1e10 @ 1
+[    0.043418] initcall 0xffffffff818f1e10 returned 0 after 0 usecs
+[    0.043419] calling  0xffffffff818f85b0 @ 1
+[    0.043420] initcall 0xffffffff818f85b0 returned 0 after 0 usecs
+[    0.043421] calling  0xffffffff818f86d0 @ 1
+[    0.043424] initcall 0xffffffff818f86d0 returned 0 after 0 usecs
+[    0.043425] calling  0xffffffff818f8830 @ 1
+[    0.043425] initcall 0xffffffff818f8830 returned 0 after 0 usecs
+[    0.043426] calling  0xffffffff818f88a0 @ 1
+[    0.043426] initcall 0xffffffff818f88a0 returned 0 after 0 usecs
+[    0.043427] calling  0xffffffff818f8a00 @ 1
+[    0.043445] initcall 0xffffffff818f8a00 returned 0 after 0 usecs
+[    0.043446] calling  0xffffffff818f9bd0 @ 1
+[    0.043447] initcall 0xffffffff818f9bd0 returned 0 after 0 usecs
+[    0.043448] calling  0xffffffff8122feb0 @ 1
+[    0.043449] initcall 0xffffffff8122feb0 returned 0 after 0 usecs
+[    0.043450] calling  0xffffffff818fb560 @ 1
+[    0.043452] initcall 0xffffffff818fb560 returned 0 after 0 usecs
+[    0.043453] calling  0xffffffff818fc380 @ 1
+[    0.043454] initcall 0xffffffff818fc380 returned 0 after 0 usecs
+[    0.043454] calling  0xffffffff818fcb60 @ 1
+[    0.043487] initcall 0xffffffff818fcb60 returned 0 after 0 usecs
+[    0.043488] calling  0xffffffff818fcec0 @ 1
+[    0.043489] initcall 0xffffffff818fcec0 returned 0 after 0 usecs
+[    0.043489] calling  0xffffffff818fd5a0 @ 1
+[    0.043490] initcall 0xffffffff818fd5a0 returned 0 after 0 usecs
+[    0.043491] calling  0xffffffff818fd5c0 @ 1
+[    0.043496] initcall 0xffffffff818fd5c0 returned 0 after 0 usecs
+[    0.043497] calling  0xffffffff818ffe00 @ 1
+[    0.043498] initcall 0xffffffff818ffe00 returned 0 after 0 usecs
+[    0.043499] calling  0xffffffff81900b40 @ 1
+[    0.043499] PCI: Probing PCI hardware
+[    0.043500] PCI: root bus 00: using default resources
+[    0.043501] PCI: Probing PCI hardware (bus 00)
+[    0.043507] PCI host bridge to bus 0000:00
+[    0.043508] pci_bus 0000:00: root bus resource [io  0x0000-0xffff]
+[    0.043510] pci_bus 0000:00: root bus resource [mem 0x00000000-0x7fffffffff]
+[    0.043511] pci_bus 0000:00: No busn resource found for root bus, will use [bus 00-ff]
+[    0.043538] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint
+[    0.043923] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint
+[    0.044305] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint
+[    0.045396] pci 0000:00:01.1: BAR 4 [io  0xc0a0-0xc0af]
+[    0.045776] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk
+[    0.045777] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk
+[    0.045777] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk
+[    0.045778] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk
+[    0.045850] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint
+[    0.046323] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint
+[    0.046879] pci 0000:00:02.0: BAR 0 [io  0xc080-0xc09f]
+[    0.047369] pci 0000:00:02.0: BAR 1 [mem 0xfebc0000-0xfebc0fff]
+[    0.048933] pci 0000:00:02.0: BAR 4 [mem 0xfebf8000-0xfebfbfff 64bit pref]
+[    0.049421] pci 0000:00:02.0: ROM [mem 0xfeb80000-0xfebbffff pref]
+[    0.049785] pci 0000:00:03.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint
+[    0.050890] pci 0000:00:03.0: BAR 0 [io  0xc000-0xc07f]
+[    0.052930] pci 0000:00:03.0: BAR 1 [mem 0xfebc1000-0xfebc1fff]
+[    0.058927] pci 0000:00:03.0: BAR 4 [mem 0xfebfc000-0xfebfffff 64bit pref]
+[    0.062199] pci_bus 0000:00: busn_res: [bus 00-ff] end is updated to 00
+[    0.062207] pci 0000:00:01.0: PIIX/ICH IRQ router [8086:7000]
+[    0.062210] PCI: pci_cache_line_size set to 64 bytes
+[    0.062292] e820: reserve RAM buffer [mem 0x0009fc00-0x0009ffff]
+[    0.062293] e820: reserve RAM buffer [mem 0x0ffdd000-0x0fffffff]
+[    0.062295] initcall 0xffffffff81900b40 returned 0 after 16000 usecs
+[    0.062296] calling  0xffffffff81902770 @ 1
+[    0.062325] initcall 0xffffffff81902770 returned 0 after 0 usecs
+[    0.062329] calling  0xffffffff818d64f0 @ 1
+[    0.062330] initcall 0xffffffff818d64f0 returned 0 after 0 usecs
+[    0.062331] calling  0xffffffff818e4370 @ 1
+[    0.062331] initcall 0xffffffff818e4370 returned -19 after 0 usecs
+[    0.062332] calling  0xffffffff818e4720 @ 1
+[    0.062333] initcall 0xffffffff818e4720 returned 0 after 0 usecs
+[    0.062333] calling  0xffffffff818e82d0 @ 1
+[    0.062340] initcall 0xffffffff818e82d0 returned 0 after 0 usecs
+[    0.062341] calling  0xffffffff818ed1b0 @ 1
+[    0.062437] clocksource: Switched to clocksource kvm-clock
+[    0.062438] initcall 0xffffffff818ed1b0 returned 0 after 6 usecs
+[    0.062439] calling  0xffffffff818f5dc0 @ 1
+[    0.062443] initcall 0xffffffff818f5dc0 returned 0 after 2 usecs
+[    0.062444] calling  0xffffffff818f5ef0 @ 1
+[    0.062445] initcall 0xffffffff818f5ef0 returned 0 after 0 usecs
+[    0.062446] calling  0xffffffff818f5f20 @ 1
+[    0.062458] initcall 0xffffffff818f5f20 returned 0 after 11 usecs
+[    0.062459] calling  0xffffffff818f5f90 @ 1
+[    0.062462] initcall 0xffffffff818f5f90 returned 0 after 1 usecs
+[    0.062463] calling  0xffffffff818f6020 @ 1
+[    0.062464] initcall 0xffffffff818f6020 returned 0 after 0 usecs
+[    0.062465] calling  0xffffffff818f6410 @ 1
+[    0.062467] initcall 0xffffffff818f6410 returned 0 after 0 usecs
+[    0.062468] calling  0xffffffff818f7020 @ 1
+[    0.062473] initcall 0xffffffff818f7020 returned 0 after 4 usecs
+[    0.062474] calling  0xffffffff818f70b0 @ 1
+[    0.062476] initcall 0xffffffff818f70b0 returned 0 after 1 usecs
+[    0.062477] calling  0xffffffff818f7310 @ 1
+[    0.062489] initcall 0xffffffff818f7310 returned 0 after 11 usecs
+[    0.062490] calling  0xffffffff818f7330 @ 1
+[    0.062497] initcall 0xffffffff818f7330 returned 0 after 5 usecs
+[    0.062498] calling  0xffffffff818f75f0 @ 1
+[    0.062504] initcall 0xffffffff818f75f0 returned 0 after 5 usecs
+[    0.062505] calling  0xffffffff818f7630 @ 1
+[    0.062506] initcall 0xffffffff818f7630 returned 0 after 0 usecs
+[    0.062507] calling  0xffffffff818f7650 @ 1
+[    0.062508] initcall 0xffffffff818f7650 returned 0 after 0 usecs
+[    0.062509] calling  0xffffffff818f7670 @ 1
+[    0.062510] initcall 0xffffffff818f7670 returned 0 after 0 usecs
+[    0.062510] calling  0xffffffff818f76a0 @ 1
+[    0.062511] initcall 0xffffffff818f76a0 returned 0 after 0 usecs
+[    0.062512] calling  0xffffffff818f76c0 @ 1
+[    0.062513] initcall 0xffffffff818f76c0 returned 0 after 0 usecs
+[    0.062514] calling  0xffffffff818f76f0 @ 1
+[    0.062515] initcall 0xffffffff818f76f0 returned 0 after 0 usecs
+[    0.062516] calling  0xffffffff818f7720 @ 1
+[    0.062517] initcall 0xffffffff818f7720 returned 0 after 0 usecs
+[    0.062517] calling  0xffffffff818f7740 @ 1
+[    0.062518] initcall 0xffffffff818f7740 returned 0 after 0 usecs
+[    0.062519] calling  0xffffffff818f7770 @ 1
+[    0.062520] initcall 0xffffffff818f7770 returned 0 after 0 usecs
+[    0.062521] calling  0xffffffff818f77a0 @ 1
+[    0.062522] initcall 0xffffffff818f77a0 returned 0 after 0 usecs
+[    0.062522] calling  0xffffffff818f7950 @ 1
+[    0.062524] initcall 0xffffffff818f7950 returned 0 after 0 usecs
+[    0.062525] calling  0xffffffff818f84c0 @ 1
+[    0.062526] initcall 0xffffffff818f84c0 returned 0 after 0 usecs
+[    0.062527] calling  0xffffffff818fb270 @ 1
+[    0.062543] initcall 0xffffffff818fb270 returned 0 after 213 usecs
+[    0.062543] calling  0xffffffff818fcb10 @ 1
+[    0.062543] initcall 0xffffffff818fcb10 returned 0 after 8 usecs
+[    0.062543] calling  0xffffffff818fd740 @ 1
+[    0.062543] initcall 0xffffffff818fd740 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818ff2f0 @ 1
+[    0.062543] initcall 0xffffffff818ff2f0 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818ff5c0 @ 1
+[    0.062543] NET: Registered PF_INET protocol family
+[    0.062543] IP idents hash table entries: 4096 (order: 3, 32768 bytes, linear)
+[    0.062543] tcp_listen_portaddr_hash hash table entries: 256 (order: 0, 4096 bytes, linear)
+[    0.062543] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)
+[    0.062543] TCP established hash table entries: 2048 (order: 2, 16384 bytes, linear)
+[    0.062543] TCP bind hash table entries: 2048 (order: 4, 65536 bytes, linear)
+[    0.062543] TCP: Hash tables configured (established 2048 bind 2048)
+[    0.062543] UDP hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    0.062543] UDP-Lite hash table entries: 256 (order: 1, 8192 bytes, linear)
+[    0.062543] initcall 0xffffffff818ff5c0 returned 0 after 122 usecs
+[    0.062543] calling  0xffffffff81900160 @ 1
+[    0.062543] NET: Registered PF_UNIX/PF_LOCAL protocol family
+[    0.062543] initcall 0xffffffff81900160 returned 0 after 2 usecs
+[    0.062543] calling  0xffffffff81900330 @ 1
+[    0.062543] initcall 0xffffffff81900330 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff81900630 @ 1
+[    0.062543] pci_bus 0000:00: resource 4 [io  0x0000-0xffff]
+[    0.062543] pci_bus 0000:00: resource 5 [mem 0x00000000-0x7fffffffff]
+[    0.062543] initcall 0xffffffff81900630 returned 0 after 4 usecs
+[    0.062543] calling  0xffffffff818cf960 @ 1
+[    0.062543] initcall 0xffffffff818cf960 returned 0 after 4 usecs
+[    0.062543] calling  0xffffffff818d9330 @ 1
+[    0.062543] initcall 0xffffffff818d9330 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818d0690 @ 1
+[    0.062543] initcall 0xffffffff818d0690 returned -19 after 0 usecs
+[    0.062543] calling  0xffffffff818d0b40 @ 1
+[    0.062543] initcall 0xffffffff818d0b40 returned 0 after 8 usecs
+[    0.062543] calling  0xffffffff818d6500 @ 1
+[    0.062543] initcall 0xffffffff818d6500 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818d6e50 @ 1
+[    0.062543] initcall 0xffffffff818d6e50 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818d9e40 @ 1
+[    0.062543] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x26bef67878b, max_idle_ns: 440795293631 ns
+[    0.062543] initcall 0xffffffff818d9e40 returned 0 after 1 usecs
+[    0.062543] calling  0xffffffff818da5b0 @ 1
+[    0.062543] platform rtc_cmos: registered platform RTC device (no PNP device found)
+[    0.062543] initcall 0xffffffff818da5b0 returned 0 after 4 usecs
+[    0.062543] calling  0xffffffff818dd070 @ 1
+[    0.062543] initcall 0xffffffff818dd070 returned 0 after 96 usecs
+[    0.062543] calling  0xffffffff818e2f00 @ 1
+[    0.062543] initcall 0xffffffff818e2f00 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818e7ac0 @ 1
+[    0.062543] initcall 0xffffffff818e7ac0 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818e7c30 @ 1
+[    0.062543] initcall 0xffffffff818e7c30 returned 0 after 3 usecs
+[    0.062543] calling  0xffffffff818e8280 @ 1
+[    0.062543] initcall 0xffffffff818e8280 returned 0 after 5 usecs
+[    0.062543] calling  0xffffffff818ece70 @ 1
+[    0.062543] initcall 0xffffffff818ece70 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818ed150 @ 1
+[    0.062543] initcall 0xffffffff818ed150 returned 0 after 8 usecs
+[    0.062543] calling  0xffffffff818ed2c0 @ 1
+[    0.062543] initcall 0xffffffff818ed2c0 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818ed2f0 @ 1
+[    0.062543] initcall 0xffffffff818ed2f0 returned 0 after 2 usecs
+[    0.062543] calling  0xffffffff818ed380 @ 1
+[    0.062543] initcall 0xffffffff818ed380 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818ed430 @ 1
+[    0.062543] initcall 0xffffffff818ed430 returned 0 after 10 usecs
+[    0.062543] calling  0xffffffff818ed8a0 @ 1
+[    0.062543] initcall 0xffffffff818ed8a0 returned 0 after 2 usecs
+[    0.062543] calling  0xffffffff818ed9e0 @ 1
+[    0.062543] initcall 0xffffffff818ed9e0 returned 0 after 25 usecs
+[    0.062543] calling  0xffffffff818edee0 @ 1
+[    0.062543] initcall 0xffffffff818edee0 returned 0 after 133 usecs
+[    0.062543] calling  0xffffffff818ee780 @ 1
+[    0.062543] initcall 0xffffffff818ee780 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818f1c50 @ 1
+[    0.062543] workingset: timestamp_bits=62 max_order=16 bucket_order=0
+[    0.062543] initcall 0xffffffff818f1c50 returned 0 after 1 usecs
+[    0.062543] calling  0xffffffff818f1f40 @ 1
+[    0.062543] initcall 0xffffffff818f1f40 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818f5fc0 @ 1
+[    0.062543] initcall 0xffffffff818f5fc0 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818f62f0 @ 1
+[    0.062543] initcall 0xffffffff818f62f0 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818f6780 @ 1
+[    0.062543] initcall 0xffffffff818f6780 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818f7280 @ 1
+[    0.062543] initcall 0xffffffff818f7280 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818f7ac0 @ 1
+[    0.062543] initcall 0xffffffff818f7ac0 returned 0 after 1 usecs
+[    0.062543] calling  0xffffffff818f7ea0 @ 1
+[    0.062543] initcall 0xffffffff818f7ea0 returned 0 after 11 usecs
+[    0.062543] calling  0xffffffff818f8310 @ 1
+[    0.062543] initcall 0xffffffff818f8310 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818f86b0 @ 1
+[    0.062543] initcall 0xffffffff818f86b0 returned 0 after 2 usecs
+[    0.062543] calling  0xffffffff818f8a50 @ 1
+[    0.062543] initcall 0xffffffff818f8a50 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818f9280 @ 1
+[    0.062543] initcall 0xffffffff818f9280 returned 0 after 291 usecs
+[    0.062543] calling  0xffffffff818f9b80 @ 1
+[    0.062543] initcall 0xffffffff818f9b80 returned 0 after 145 usecs
+[    0.062543] calling  0xffffffff818fa310 @ 1
+[    0.062543] initcall 0xffffffff818fa310 returned 0 after 3 usecs
+[    0.062543] calling  0xffffffff818fa400 @ 1
+[    0.062543] virtio-pci 0000:00:02.0: PCI->APIC IRQ transform: INT A -> IRQ 10
+[    0.062543] probe of 0000:00:02.0 returned 0 after 747 usecs
+[    0.062543] virtio-pci 0000:00:03.0: PCI->APIC IRQ transform: INT A -> IRQ 11
+[    0.062543] probe of 0000:00:03.0 returned 0 after 1913 usecs
+[    0.062543] initcall 0xffffffff818fa400 returned 0 after 2668 usecs
+[    0.062543] calling  0xffffffff818fa570 @ 1
+[    0.062543] initcall 0xffffffff818fa570 returned 0 after 0 usecs
+[    0.062543] calling  0xffffffff818fa590 @ 1
+[    0.062681] initcall 0xffffffff818fa590 returned 0 after 168 usecs
+[    0.062682] calling  0xffffffff818fb010 @ 1
+[    0.062683] Serial: 8250/16550 driver, 4 ports, IRQ sharing disabled
+[    0.062691] probe of serial8250:0 returned 0 after 1 usecs
+[    0.062691] probe of serial8250:0.0 returned 0 after 1 usecs
+[    0.062691] serial8250: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A
+[    0.062893] probe of serial8250:0.1 returned 0 after 1 usecs
+[    0.063068] probe of serial8250:0.2 returned 0 after 1 usecs
+[    0.063324] probe of serial8250:0.3 returned 0 after 1 usecs
+[    0.063526] probe of serial8250 returned 0 after 1 usecs
+[    0.063526] initcall 0xffffffff818fb010 returned 0 after 857 usecs
+[    0.063526] calling  0xffffffff818fb320 @ 1
+[    0.063526] initcall 0xffffffff818fb320 returned 0 after 2 usecs
+[    0.063526] calling  0xffffffff818fbd30 @ 1
+[    0.063526] initcall 0xffffffff818fbd30 returned 0 after 7 usecs
+[    0.063526] calling  0xffffffff818fbd90 @ 1
+[    0.063737] initcall 0xffffffff818fbd90 returned 0 after 191 usecs
+[    0.063737] calling  0xffffffff818fc020 @ 1
+[    0.063737] virtio_blk virtio1: 2/0/0 default/read/poll queues
+[    0.063737] virtio_blk virtio1: [vda] 122880 512-byte logical blocks (62.9 MB/60.0 MiB)
+[    0.064872] probe of virtio1 returned 0 after 1349 usecs
+[    0.064872] initcall 0xffffffff818fc020 returned 0 after 1355 usecs
+[    0.064872] calling  0xffffffff818fc130 @ 1
+[    0.064872] initcall 0xffffffff818fc130 returned 0 after 1 usecs
+[    0.064872] calling  0xffffffff818fc1a0 @ 1
+[    0.064872] probe of virtio0 returned 0 after 759 usecs
+[    0.064872] initcall 0xffffffff818fc1a0 returned 0 after 763 usecs
+[    0.064872] calling  0xffffffff818fc240 @ 1
+[    0.064872] initcall 0xffffffff818fc240 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818fd4e0 @ 1
+[    0.064872] initcall 0xffffffff818fd4e0 returned 0 after 1 usecs
+[    0.064872] calling  0xffffffff818fd730 @ 1
+[    0.064872] initcall 0xffffffff818fd730 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818ffde0 @ 1
+[    0.064872] initcall 0xffffffff818ffde0 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818fff70 @ 1
+[    0.064872] initcall 0xffffffff818fff70 returned 0 after 30 usecs
+[    0.064872] calling  0xffffffff819000f0 @ 1
+[    0.064872] initcall 0xffffffff819000f0 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff81900520 @ 1
+[    0.064872] NET: Registered PF_PACKET protocol family
+[    0.064872] initcall 0xffffffff81900520 returned 0 after 1 usecs
+[    0.064872] calling  0xffffffff818dd800 @ 1
+[    0.064872] initcall 0xffffffff818dd800 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818ddd80 @ 1
+[    0.064872] initcall 0xffffffff818ddd80 returned -22 after 0 usecs
+[    0.064872] calling  0xffffffff818e02d0 @ 1
+[    0.064872] initcall 0xffffffff818e02d0 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e1020 @ 1
+[    0.064872] initcall 0xffffffff818e1020 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e1960 @ 1
+[    0.064872] initcall 0xffffffff818e1960 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e2300 @ 1
+[    0.064872] IPI shorthand broadcast: enabled
+[    0.064872] initcall 0xffffffff818e2300 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e2390 @ 1
+[    0.064872] initcall 0xffffffff818e2390 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e4c20 @ 1
+[    0.064872] initcall 0xffffffff818e4c20 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e6f00 @ 1
+[    0.064872] initcall 0xffffffff818e6f00 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e7ae0 @ 1
+[    0.064872] initcall 0xffffffff818e7ae0 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e7b10 @ 1
+[    0.064872] initcall 0xffffffff818e7b10 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e8130 @ 1
+[    0.064872] initcall 0xffffffff818e8130 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e8160 @ 1
+[    0.064872] initcall 0xffffffff818e8160 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818e9840 @ 1
+[    0.064872] initcall 0xffffffff818e9840 returned 0 after 262 usecs
+[    0.064872] calling  0xffffffff818e9de0 @ 1
+[    0.064872] initcall 0xffffffff818e9de0 returned 0 after 1 usecs
+[    0.064872] calling  0xffffffff818ea020 @ 1
+[    0.064872] initcall 0xffffffff818ea020 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818ea5c0 @ 1
+[    0.064872] initcall 0xffffffff818ea5c0 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818ea6e0 @ 1
+[    0.064872] initcall 0xffffffff818ea6e0 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818ea710 @ 1
+[    0.064872] initcall 0xffffffff818ea710 returned 0 after 0 usecs
+[    0.064872] calling  0xffffffff818ea830 @ 1
+[    0.064872] sched_clock: Marking stable (58114863, 576397)->(82891928, -24200668)
+[    0.066206] initcall 0xffffffff818ea830 returned 0 after 1 usecs
+[    0.066206] calling  0xffffffff818eb280 @ 1
+[    0.066209] initcall 0xffffffff818eb280 returned 0 after 2 usecs
+[    0.066210] calling  0xffffffff818f5a20 @ 1
+[    0.066210] initcall 0xffffffff818f5a20 returned 0 after 0 usecs
+[    0.066211] calling  0xffffffff818f84f0 @ 1
+[    0.066212] initcall 0xffffffff818f84f0 returned 0 after 0 usecs
+[    0.066213] calling  0xffffffff818f8890 @ 1
+[    0.066213] initcall 0xffffffff818f8890 returned 0 after 0 usecs
+[    0.066214] calling  0xffffffff818f9dc0 @ 1
+[    0.066215] initcall 0xffffffff818f9dc0 returned 0 after 0 usecs
+[    0.066215] calling  0xffffffff818fa380 @ 1
+[    0.066221] initcall 0xffffffff818fa380 returned 0 after 5 usecs
+[    0.066222] calling  0xffffffff81257e10 @ 1
+[    0.066222] initcall 0xffffffff81257e10 returned 0 after 0 usecs
+[    0.066223] calling  0xffffffff8125c100 @ 1
+[    0.066274] initcall 0xffffffff8125c100 returned 0 after 50 usecs
+[    0.066275] calling  0xffffffff818fd4d0 @ 1
+[    0.066275] initcall 0xffffffff818fd4d0 returned 0 after 0 usecs
+[    0.066276] calling  0xffffffff812bb530 @ 1
+[    0.066276] initcall 0xffffffff812bb530 returned 0 after 0 usecs
+[    0.066277] calling  0xffffffff818fd5b0 @ 1
+[    0.066278] initcall 0xffffffff818fd5b0 returned 0 after 0 usecs
+[    0.066278] calling  0xffffffff818fe850 @ 1
+[    0.066279] initcall 0xffffffff818fe850 returned 0 after 0 usecs
+[    0.066279] calling  0xffffffff818fef90 @ 1
+[    0.066281] initcall 0xffffffff818fef90 returned 0 after 0 usecs
+[    0.070083] EXT4-fs (vda): mounted filesystem 6f37e7d0-f796-4696-a7e1-a5347e950e06 r/w with ordered data mode. Quota mode: disabled.
+[    0.070090] VFS: Mounted root (ext4 filesystem) on device 254:0.
+[    0.070118] devtmpfs: mounted
+[    0.070292] Freeing unused kernel image (initmem) memory: 736K
+[    0.070294] Write protecting the kernel read-only data: 8192k
+[    0.070673] Freeing unused kernel image (rodata/data gap) memory: 1492K
+[    0.070676] Run /sbin/init as init process
+[    0.070677]   with arguments:
+[    0.070677]     /sbin/init
+[    0.070678]   with environment:
+[    0.070678]     HOME=/
+[    0.070679]     TERM=linux
+[    0.086674] EXT4-fs (vda): re-mounted 6f37e7d0-f796-4696-a7e1-a5347e950e06 r/w. Quota mode: disabled.

@@ -1,0 +1,38 @@
+#!/bin/sh
+# Ostatni skrypt startowy (BusyBox init uruchamia S??* po kolei).
+# Wypisuje pomiary jedną linią "BOOTSTATS ..." - tę linię czyta scripts/bench.py.
+
+case "$1" in
+	start) ;;
+	*) exit 0 ;;
+esac
+
+# Czas od startu jądra do końca skryptów startowych (system gotowy)
+uptime=$(cut -d' ' -f1 /proc/uptime)
+
+# Chwila, w której jądro skończyło inicjalizację i uruchomiło /sbin/init
+kinit=$(dmesg | sed -n 's/^\[ *\([0-9.]*\)\] Run \/sbin\/init as init process.*/\1/p' | head -n 1)
+[ -n "$kinit" ] || kinit=$(dmesg | sed -n 's/^\[ *\([0-9.]*\)\] Freeing unused kernel.*/\1/p' | tail -n 1)
+[ -n "$kinit" ] || kinit=NA
+
+mem() { sed -n "s/^$1: *\([0-9]*\) kB/\1/p" /proc/meminfo; }
+
+# Ile sterowników zarejestrowało się na wszystkich magistralach
+drivers=$(ls -d /sys/bus/*/drivers/* 2>/dev/null | wc -l)
+
+line="BOOTSTATS kernel=$(uname -r) uptime=$uptime kernel_init=$kinit"
+line="$line memtotal_kb=$(mem MemTotal) memfree_kb=$(mem MemFree) memavail_kb=$(mem MemAvailable)"
+line="$line slab_kb=$(mem Slab) drivers=$drivers"
+echo "$line"
+echo "$line" >/tmp/bootstats
+
+# Linia jądra o podziale pamięci (kod, dane, ...), jeśli ta wersja ją wypisuje
+kmem=$(dmesg | sed -n 's/^\[ *[0-9.]*\] \(Memory: .*\)/\1/p' | head -n 1)
+[ -z "$kmem" ] || echo "BOOTSTATS_KMEM $kmem"
+
+# Tryb analizy initcalli (bench.py --initcalls): zrzut całego dmesg na konsolę
+if grep -qw initcall_debug /proc/cmdline; then
+	echo "BOOTSTATS_DMESG_BEGIN"
+	dmesg
+	echo "BOOTSTATS_DMESG_END"
+fi

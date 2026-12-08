@@ -1,0 +1,92 @@
+<?xml version="1.0" standalone="no"?> 
+<svg width="2000" height="100%" version="1.1" xmlns="http://www.w3.org/2000/svg">
+<rect x="314.402062018941" width="9.21850749105192" y="150" height="145" style="fill:rgb(0,0,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(315.402062018941,154) rotate(90)" font-size="3pt">thermal_init</text>
+<rect x="328.608137214532" width="11.5347154033765" y="150" height="145" style="fill:rgb(0,255,0);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(329.608137214532,154) rotate(90)" font-size="3pt">default_bdi_init</text>
+<rect x="342.875977954452" width="397.955402109531" y="150" height="145" style="fill:rgb(255,0,20);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(348.875977954452,154) rotate(90)">acpi_init</text>
+<rect x="749.571204586488" width="68.1582781666717" y="150" height="145" style="fill:rgb(255,255,20);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(755.571204586488,154) rotate(90)">hpet_late_init</text>
+<rect x="817.961103544392" width="5.58978176174344" y="150" height="145" style="fill:rgb(255,0,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(818.961103544392,154) rotate(90)" font-size="3pt">clocksource_done_booting</text>
+<rect x="826.561955592157" width="2.47062177314626" y="150" height="145" style="fill:rgb(0,255,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(827.561955592157,154) rotate(90)" font-size="3pt">netfs_init</text>
+<rect x="829.464936175604" width="2.26988375407802" y="150" height="145" style="fill:rgb(0,128,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(830.464936175604,154) rotate(90)" font-size="3pt">pnpacpi_init</text>
+<rect x="831.781144087929" width="2.48606315922825" y="150" height="145" style="fill:rgb(0,255,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(832.781144087929,154) rotate(90)" font-size="3pt">chr_dev_init</text>
+<rect x="834.761331601786" width="83.2599537550283" y="150" height="145" style="fill:rgb(255,0,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(840.761331601786,154) rotate(90)">init_acpi_pm_clocksource</text>
+<rect x="918.360995850622" width="2.74856672262513" y="150" height="145" style="fill:rgb(255,255,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(919.360995850622,154) rotate(90)" font-size="3pt">inet_init</text>
+<rect x="922.26766652941" width="3.56696018497973" y="150" height="145" style="fill:rgb(255,128,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(923.26766652941,154) rotate(90)" font-size="3pt">cfg80211_init</text>
+<rect x="928.228041557125" width="11.3803015425549" y="150" height="145" style="fill:rgb(128,255,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(929.228041557125,154) rotate(90)" font-size="3pt">rapl_pmu_init</text>
+<rect x="940.442177948117" width="21.2627886351399" y="150" height="145" style="fill:rgb(0,0,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(946.442177948117,154) rotate(90)">umwait_init</text>
+<rect x="961.735849355421" width="38.0012511482057" y="150" height="145" style="fill:rgb(0,255,0);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(967.735849355421,154) rotate(90)">msr_init</text>
+<rect x="999.767983275791" width="31.8246967153399" y="150" height="145" style="fill:rgb(255,0,20);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1005.76798327579,154) rotate(90)">cpuid_init</text>
+<rect x="1035.14419879003" width="587.838126761902" y="150" height="145" style="fill:rgb(255,255,20);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1041.14419879003,154) rotate(90)">init_blk_tracer</text>
+<rect x="1630.4559564157" width="86.1011687941464" y="150" height="145" style="fill:rgb(255,0,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1636.4559564157,154) rotate(90)">jent_mod_init</text>
+<rect x="1717.39096005828" width="4.66329859681377" y="150" height="145" style="fill:rgb(0,255,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1718.39096005828,154) rotate(90)" font-size="3pt">percpu_counter_startup</text>
+<rect x="1722.90353488961" width="3.99931899528019" y="150" height="145" style="fill:rgb(0,128,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1723.90353488961,154) rotate(90)" font-size="3pt">acpi_button_driver_init</text>
+<rect x="1727.30432992303" width="2.3470906844891" y="150" height="145" style="fill:rgb(0,255,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1728.30432992303,154) rotate(90)" font-size="3pt">acpi_processor_driver_init</text>
+<rect x="1729.69774476577" width="2.42429761489961" y="150" height="145" style="fill:rgb(255,0,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1730.69774476577,154) rotate(90)" font-size="3pt">acpi_thermal_init</text>
+<rect x="1732.39998733014" width="44.7491368661115" y="150" height="145" style="fill:rgb(255,255,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1738.39998733014,154) rotate(90)">virtio_pci_driver_init</text>
+<rect x="1777.73589686738" width="3.61328434322627" y="150" height="145" style="fill:rgb(255,128,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1778.73589686738,154) rotate(90)" font-size="3pt">serial8250_init</text>
+<rect x="1784.19039624972" width="3.79858097621218" y="150" height="145" style="fill:rgb(128,255,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1785.19039624972,154) rotate(90)" font-size="3pt">cacheinfo_sysfs_init</text>
+<rect x="1788.03530138418" width="7.76701719932817" y="150" height="145" style="fill:rgb(0,0,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1789.03530138418,154) rotate(90)" font-size="3pt">loop_init</text>
+<rect x="1795.83320135567" width="24.1503278325047" y="150" height="145" style="fill:rgb(0,255,0);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1801.83320135567,154) rotate(90)">virtio_blk_init</text>
+<rect x="1820.91001235311" width="10.6082322384466" y="150" height="145" style="fill:rgb(255,0,20);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1821.91001235311,154) rotate(90)" font-size="3pt">piix_init</text>
+<rect x="1833.294003991" width="10.9170599600898" y="150" height="145" style="fill:rgb(255,255,20);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1834.294003991,154) rotate(90)" font-size="3pt">virtio_net_driver_init</text>
+<rect x="1847.36110671186" width="11.3339773843086" y="150" height="145" style="fill:rgb(255,0,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1848.36110671186,154) rotate(90)" font-size="3pt">i8042_init</text>
+<rect x="1859.17376706471" width="2.03826296284569" y="150" height="145" style="fill:rgb(0,255,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1860.17376706471,154) rotate(90)" font-size="3pt">psmouse_init</text>
+<rect x="1861.24291279972" width="7.24201007253487" y="150" height="145" style="fill:rgb(0,128,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1862.24291279972,154) rotate(90)" font-size="3pt">cmos_init</text>
+<rect x="1879.83434164265" width="5.46625067308628" y="150" height="145" style="fill:rgb(0,255,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1880.83434164265,154) rotate(90)" font-size="3pt">inet6_init</text>
+<rect x="1887.50871052548" width="2.9801875138578" y="150" height="145" style="fill:rgb(255,0,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1888.50871052548,154) rotate(90)" font-size="3pt">mcheck_init_device</text>
+<rect x="1892.28009882487" width="23.4554654588076" y="150" height="145" style="fill:rgb(255,255,128);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1898.28009882487,154) rotate(90)">param_sysfs_builtin_init</text>
+<rect x="1920.53783535523" width="17.4178835006812" y="150" height="145" style="fill:rgb(255,128,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1926.53783535523,154) rotate(90)">slab_sysfs_init</text>
+<rect x="1938.12557410282" width="3.08827721643297" y="150" height="145" style="fill:rgb(128,255,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1939.12557410282,154) rotate(90)" font-size="3pt">memory_tier_late_init</text>
+<rect x="1943.54550061766" width="5.88316809730441" y="150" height="145" style="fill:rgb(0,0,255);fill-opacity:0.5;stroke-width:1;stroke:rgb(0,0,0)"/>
+<text transform="translate(1944.54550061766,154) rotate(90)" font-size="3pt">regulatory_init_db</text>
+<text transform="translate(0,89) rotate(90)">0.01</text>
+<text transform="translate(130,89) rotate(90)">0.02</text>
+<text transform="translate(260,89) rotate(90)">0.03</text>
+<text transform="translate(390,89) rotate(90)">0.03</text>
+<text transform="translate(520,89) rotate(90)">0.04</text>
+<text transform="translate(650,89) rotate(90)">0.05</text>
+<text transform="translate(780,89) rotate(90)">0.06</text>
+<text transform="translate(910,89) rotate(90)">0.07</text>
+<text transform="translate(1040,89) rotate(90)">0.08</text>
+<text transform="translate(1170,89) rotate(90)">0.08</text>
+<text transform="translate(1300,89) rotate(90)">0.09</text>
+<text transform="translate(1430,89) rotate(90)">0.1</text>
+<text transform="translate(1560,89) rotate(90)">0.11</text>
+<text transform="translate(1690,89) rotate(90)">0.12</text>
+<text transform="translate(1820,89) rotate(90)">0.13</text>
+</svg>

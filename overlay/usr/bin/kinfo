@@ -1,0 +1,26 @@
+#!/bin/sh
+# Krótkie podsumowanie do pokazania na żywo: wpisz `kinfo` po zalogowaniu.
+
+uptime='?' kernel_init='?' memtotal_kb=0 memavail_kb=0 drivers='?'
+if [ -f /tmp/bootstats ]; then
+	for kv in $(cat /tmp/bootstats); do
+		case $kv in
+			uptime=* | kernel_init=* | memtotal_kb=* | memavail_kb=* | drivers=*) eval "$kv" ;;
+		esac
+	done
+fi
+
+echo "Jądro:              $(uname -r)"
+echo "Jądro gotowe po:    ${kernel_init} s   (start /sbin/init)"
+echo "System gotowy po:   ${uptime} s   (koniec skryptów startowych)"
+echo "RAM dla systemu:    $((${memtotal_kb:-0} / 1024)) MiB   (reszta zajęta przez jądro)"
+echo "RAM wolny:          $((${memavail_kb:-0} / 1024)) MiB"
+echo "Sterowniki:         ${drivers} zarejestrowanych"
+echo
+echo "Urządzenia PCI -> sterownik, który je obsługuje:"
+for d in /sys/bus/pci/devices/*; do
+	[ -e "$d" ] || continue
+	drv='-'
+	[ -L "$d/driver" ] && drv=$(basename "$(readlink "$d/driver")")
+	echo "  ${d##*/}  $(cat "$d/vendor"):$(cat "$d/device")  ->  $drv"
+done
